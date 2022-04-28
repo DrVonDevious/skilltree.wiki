@@ -3,6 +3,7 @@
 |------------------------|--------|-----------------------------------------------|
 | /                      | GET    | main api index                                |
 | /trees                 | GET    | returns a list of all trees                   |
+| /trees                 | POST   | creates a single tree                         |
 | /trees/:id             | GET    | returns a single tree                         |
 | /trees/:id             | DELETE | deletes a single tree                         |
 | /trees/:id/name        | PATCH  | updates the name of a tree                    |
@@ -28,6 +29,7 @@ Requires a valid user token
 `/trees`
 ### Method
 `GET`
+## Create A Tree
 ## Get A Single Tree
 ## Delete A Tree
 ## Update Tree Name
