@@ -1,4 +1,4 @@
-### List of all API endpoints
+# List of all API endpoints
 | URI                    | Method | Description                                   |
 |------------------------|--------|-----------------------------------------------|
 | /                      | GET    | main api index                                |
