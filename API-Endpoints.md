@@ -20,21 +20,28 @@
 | /leaves/:id/name       | PATCH  | updates the name of a leaf                    |
 | /leaves/:id/content    | PATCH  | updates the content of a leaf                 |
 | /leaves/:id/position   | PATCH  | updates the position of a leaf                |
-# Get All Trees
-# Get A Single Tree
-# Delete A Tree
-# Update Tree Name
-# Update Tree Description
-# Create A Branch
-# Get All Tree Branches
-# Get A Single Branch
-# Delete A Branch
-# Update Branch Name
-# Update Branch Position
-# Get All Branch Leaves
-# Create A Leaf
-# Get A Single Leaf
-# Delete A Leaf
-# Update Leaf Name
-# Update Leaf Content
-# Update Leaf Position
+## Get All Trees
+Returns a list of all existing trees
+### Headers
+Requires a valid user token
+### URI
+`/trees`
+### Method
+`GET`
+## Get A Single Tree
+## Delete A Tree
+## Update Tree Name
+## Update Tree Description
+## Create A Branch
+## Get All Tree Branches
+## Get A Single Branch
+## Delete A Branch
+## Update Branch Name
+## Update Branch Position
+## Get All Branch Leaves
+## Create A Leaf
+## Get A Single Leaf
+## Delete A Leaf
+## Update Leaf Name
+## Update Leaf Content
+## Update Leaf Position
